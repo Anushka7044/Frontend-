@@ -129,7 +129,8 @@
   border-top: 1px solid var(--border-light);
 }
 
-.checklist-column h4, .suggestions-column h4 {
+.checklist-column h4,
+.suggestions-column h4 {
   font-size: 0.82rem;
   font-weight: 700;
   color: var(--text-main);
@@ -175,7 +176,7 @@
 .linkedin-view-tabs {
   display: flex;
   gap: 0.5rem;
-  background: #F1F5F9;
+  background: var(--bg-card);
   padding: 0.25rem;
   border-radius: var(--radius-md);
   border: 1px solid var(--border);
@@ -311,7 +312,7 @@
 
 .linkedin-headline-text {
   font-size: 1.05rem;
-  color: #334155;
+  color: var(--text-secondary);
   margin-top: 0.2rem;
   max-width: 680px;
   line-height: 1.45;
@@ -390,7 +391,7 @@
 }
 
 .interest-preview-item {
-  background: #F8FAFC;
+  background: var(--bg-card-subtle);
   padding: 0.75rem 1rem;
   border-radius: var(--radius-md);
   border: 1px solid var(--border);
@@ -413,7 +414,7 @@
 /* Project preview card */
 .linkedin-proj-card {
   padding: 1rem;
-  background: #F8FAFC;
+  background: var(--bg-card-subtle);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   display: flex;

@@ -227,7 +227,7 @@
 }
 
 .p-status-pill.assigned {
-  background: #F1F5F9;
+  background: var(--bg-card-subtle);
   color: var(--text-muted);
   border: 1px solid var(--border);
 }
@@ -303,7 +303,7 @@
   left: 2rem;
   right: 2rem;
   height: 2px;
-  background: #E2E8F0;
+  background: var(--border);
   z-index: 1;
 }
 

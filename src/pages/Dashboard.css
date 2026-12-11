@@ -978,3 +978,76 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* ==========================================================================
+   MINT SHELL CANVAS CONTRAST OVERRIDES FOR INNER PAGE HEADERS
+   (Elements placed directly on the light Mint Glass viewport rather than dark cards)
+   ========================================================================== */
+
+.dashboard-content-scroll .notes-page-title,
+.dashboard-content-scroll .results-page-title,
+.dashboard-content-scroll .skills-page-title,
+.dashboard-content-scroll .recs-page-title,
+.dashboard-content-scroll .challenges-page-title,
+.dashboard-content-scroll .projects-page-title,
+.dashboard-content-scroll .achievements-page-title,
+.dashboard-content-scroll .progress-page-title,
+.dashboard-content-scroll .linkedin-title-block h1,
+.dashboard-content-scroll .resume-header-title-block h1,
+.dashboard-content-scroll .repos-section-header h2,
+.dashboard-content-scroll .repos-section-header h3,
+.dashboard-content-scroll .semester-tabs-title,
+.dashboard-content-scroll .group-title {
+  color: #24372E;
+}
+
+.dashboard-content-scroll .challenge-modal-card .challenges-page-title {
+  color: var(--text-main);
+}
+
+.dashboard-content-scroll .notes-page-subtitle,
+.dashboard-content-scroll .results-page-subtitle,
+.dashboard-content-scroll .skills-page-subtitle,
+.dashboard-content-scroll .recs-page-subtitle,
+.dashboard-content-scroll .challenges-page-subtitle,
+.dashboard-content-scroll .projects-page-subtitle,
+.dashboard-content-scroll .achievements-page-subtitle,
+.dashboard-content-scroll .progress-page-subtitle,
+.dashboard-content-scroll .linkedin-title-block p,
+.dashboard-content-scroll .resume-header-title-block p,
+.dashboard-content-scroll .page-breadcrumb,
+.dashboard-content-scroll .group-sub {
+  color: #587164;
+}
+
+.dashboard-content-scroll .page-breadcrumb .active {
+  color: #2D7054;
+}
+
+.dashboard-content-scroll .notes-cta-group .btn-outline,
+.dashboard-content-scroll .results-header-row .btn-outline,
+.dashboard-content-scroll .skills-cta-group .btn-outline,
+.dashboard-content-scroll .linkedin-top-header .btn-outline,
+.dashboard-content-scroll .resume-header-actions .btn-outline {
+  background: rgba(255, 255, 255, 0.72);
+  border-color: rgba(57, 138, 105, 0.28);
+  color: #24372E;
+}
+
+.dashboard-content-scroll .notes-cta-group .btn-outline:hover,
+.dashboard-content-scroll .results-header-row .btn-outline:hover,
+.dashboard-content-scroll .skills-cta-group .btn-outline:hover,
+.dashboard-content-scroll .linkedin-top-header .btn-outline:hover,
+.dashboard-content-scroll .resume-header-actions .btn-outline:hover {
+  background: #FFFFFF;
+  border-color: #398A69;
+  color: #1E4634;
+}
+
+.dashboard-content-scroll .showcase-tab-btn:not(.active) {
+  color: #587164;
+}
+
+.dashboard-content-scroll .showcase-tab-btn:not(.active):hover {
+  color: #24372E;
+}

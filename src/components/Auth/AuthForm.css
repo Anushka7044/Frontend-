@@ -1,9 +1,9 @@
 /* ==========================================================================
-   AUTH FORM & INPUT STYLING (Modern Light SaaS Theme)
+   AUTH FORM & INPUT STYLING (Midnight Navy Theme, scoped to Auth forms)
    ========================================================================== */
 
 /* Reusable Form Field Styles */
-.form-group {
+.auth-form-card .form-group {
   display: flex;
   flex-direction: column;
   gap: 0.4rem;
@@ -11,7 +11,7 @@
   text-align: left;
 }
 
-.form-label {
+.auth-form-card .form-label {
   font-size: 0.88rem;
   font-weight: 600;
   color: var(--text-main);
@@ -21,7 +21,7 @@
 }
 
 .required-star {
-  color: #EF4444;
+  color: #F87171;
 }
 
 /* Input Container Wrapper */
@@ -30,22 +30,27 @@
   width: 100%;
   display: flex;
   align-items: center;
-  background: #F8FAFC;
+  background: var(--bg-input);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   box-sizing: border-box;
   transition: all var(--transition-fast);
 }
 
+.input-wrapper:hover {
+  background: var(--bg-input-hover);
+  border-color: var(--border-hover);
+}
+
 .input-wrapper:focus-within {
-  background: #FFFFFF;
+  background: var(--bg-card-subtle);
   border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+  box-shadow: 0 0 0 3px rgba(136, 117, 255, 0.18);
 }
 
 .input-wrapper.input-error-border {
-  border-color: #EF4444;
-  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.12);
+  border-color: #F87171;
+  box-shadow: 0 0 0 3px rgba(248, 113, 113, 0.15);
 }
 
 /* Leading Decorative Icon: Vertically centered & non-blocking */
@@ -65,9 +70,13 @@
   z-index: 2;
 }
 
-/* Form Input: Explicit height, proper padding, overriding generic index.css rules */
-.input-wrapper .form-input,
-.form-input {
+.input-wrapper:focus-within .input-icon-left {
+  color: var(--primary);
+}
+
+/* Form Input inside .input-wrapper: Scoped so it never overrides modal inputs */
+.auth-form-card .input-wrapper .form-input,
+.input-wrapper .form-input {
   box-sizing: border-box;
   width: 100%;
   min-width: 0;
@@ -85,29 +94,29 @@
   box-shadow: none;
 }
 
-.input-wrapper .form-input:focus,
-.form-input:focus {
+.auth-form-card .input-wrapper .form-input:focus,
+.input-wrapper .form-input:focus {
   background: transparent;
   border: none;
   outline: none;
   box-shadow: none;
 }
 
-.input-wrapper .form-input::placeholder,
-.form-input::placeholder {
+.auth-form-card .input-wrapper .form-input::placeholder,
+.input-wrapper .form-input::placeholder {
   color: var(--text-subtle);
   opacity: 1;
 }
 
 /* Password Input: Reserve right padding for the toggle button */
-.input-wrapper .form-input.password-input,
-.form-input.password-input {
+.auth-form-card .input-wrapper .form-input.password-input,
+.input-wrapper .form-input.password-input {
   padding-right: 2.85rem;
 }
 
-/* Form Select inside .input-wrapper: Transparent background to avoid double borders */
-.input-wrapper .form-select,
-.form-select {
+/* Form Select inside .input-wrapper: Scoped transparent background */
+.auth-form-card .input-wrapper .form-select,
+.input-wrapper .form-select {
   box-sizing: border-box;
   width: 100%;
   min-width: 0;
@@ -126,21 +135,19 @@
   cursor: pointer;
   appearance: none;
   -webkit-appearance: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2364748B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23A6AEC7' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 0.85rem center;
   background-size: 16px 16px;
   transition: all var(--transition-fast);
 }
 
-.input-wrapper .form-select option,
-.form-select option {
-  background: #FFFFFF;
+.input-wrapper .form-select option {
+  background: var(--bg-card);
   color: var(--text-main);
 }
 
-.input-wrapper .form-select:focus,
-.form-select:focus {
+.input-wrapper .form-select:focus {
   background-color: transparent;
   border: none;
   outline: none;
@@ -172,12 +179,12 @@
 .password-toggle-btn:hover,
 .input-wrapper .password-toggle-btn:hover {
   color: var(--text-main);
-  background-color: rgba(0, 0, 0, 0.05);
+  background-color: rgba(255, 255, 255, 0.08);
 }
 
 .form-error-msg {
   font-size: 0.78rem;
-  color: #DC2626;
+  color: #F87171;
   margin-top: 0.2rem;
   display: flex;
   align-items: center;
@@ -198,7 +205,7 @@
   width: 1.15rem;
   height: 1.15rem;
   border-radius: 4px;
-  background: #FFFFFF;
+  background: var(--bg-input);
   border: 1px solid var(--border);
   accent-color: var(--primary);
   cursor: pointer;
@@ -220,8 +227,9 @@
 /* Password Strength Meter */
 .strength-meter-box {
   margin-top: 0.4rem;
+  margin-bottom: 1rem;
   padding: 0.65rem 0.85rem;
-  background: #F8FAFC;
+  background: var(--bg-card-subtle);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
   display: flex;
@@ -245,7 +253,7 @@
 
 .strength-bar-track {
   height: 4px;
-  background: #E2E8F0;
+  background: var(--border);
   border-radius: var(--radius-full);
   overflow: hidden;
 }

@@ -17,7 +17,7 @@
   padding: 2rem;
   display: flex;
   flex-direction: column;
-  background: #FFFFFF;
+  background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: var(--radius-xl);
   box-shadow: var(--shadow-sm);
@@ -26,7 +26,7 @@
 
 .preview-card:hover {
   transform: translateY(-3px);
-  border-color: #C7D2FE;
+  border-color: var(--primary-light-border);
   box-shadow: var(--shadow-md);
 }
 
@@ -62,10 +62,10 @@
   justify-content: center;
 }
 
-.card-badge-icon.blue { background: #EFF6FF; color: #2563EB; }
-.card-badge-icon.orange { background: #FFF7ED; color: #EA580C; }
-.card-badge-icon.purple { background: #FAF5FF; color: #9333EA; }
-.card-badge-icon.yellow { background: #FEFCE8; color: #CA8A04; }
+.card-badge-icon.blue { background: rgba(56, 189, 248, 0.15); color: #38BDF8; }
+.card-badge-icon.orange { background: rgba(249, 115, 22, 0.15); color: #FB923C; }
+.card-badge-icon.purple { background: rgba(167, 139, 250, 0.15); color: #A78BFA; }
+.card-badge-icon.yellow { background: rgba(251, 191, 36, 0.15); color: #FBBF24; }
 
 /* Skills bars */
 .skills-bar-list {
@@ -93,7 +93,7 @@
 
 .meter-track {
   height: 8px;
-  background: #E2E8F0;
+  background: var(--border);
   border-radius: var(--radius-full);
   overflow: hidden;
 }
@@ -142,7 +142,7 @@
 
 .streak-stat-box {
   padding: 0.85rem 1rem;
-  background: #F8FAFC;
+  background: var(--bg-card-subtle);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   display: flex;
@@ -184,8 +184,8 @@
   border-radius: 3px;
 }
 
-.heatmap-cell.level-1 { background: #F1F5F9; border: 1px solid #E2E8F0; }
-.heatmap-cell.level-2 { background: #FED7AA; }
+.heatmap-cell.level-1 { background: var(--bg-card-subtle); border: 1px solid var(--border); }
+.heatmap-cell.level-2 { background: rgba(249, 115, 22, 0.4); }
 .heatmap-cell.level-3 { background: #F97316; }
 
 /* Projects Card */
@@ -248,7 +248,7 @@
   font-size: 0.72rem;
   padding: 0.15rem 0.5rem;
   border-radius: var(--radius-full);
-  background: #F1F5F9;
+  background: var(--bg-card-subtle);
   border: 1px solid var(--border);
   color: var(--text-muted);
 }
@@ -287,7 +287,7 @@
   align-items: center;
   gap: 0.65rem;
   padding: 0.65rem 0.85rem;
-  background: #F8FAFC;
+  background: var(--bg-card-subtle);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   font-size: 0.85rem;

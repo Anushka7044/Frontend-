@@ -278,15 +278,15 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  background: #F8FAFC;
+  background: var(--bg-card-subtle);
   padding: 0.45rem 0.85rem;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border);
 }
 
 .streak-metric-badge.highlight {
-  border-color: #FED7AA;
-  background: #FFF7ED;
+  border-color: rgba(251, 146, 60, 0.35);
+  background: rgba(249, 115, 22, 0.12);
 }
 
 .streak-metric-val {
@@ -353,8 +353,8 @@
 
 /* Cell Intensity Levels (Standard GitHub Green Ramp) */
 .heatmap-cell.level-0 {
-  background: #F1F5F9;
-  border: 1px solid #E2E8F0;
+  background: var(--bg-card-subtle);
+  border: 1px solid var(--border);
 }
 
 .heatmap-cell.level-1 {
@@ -413,7 +413,7 @@
 .repos-tabs-group {
   display: flex;
   gap: 0.4rem;
-  background: #F1F5F9;
+  background: var(--bg-card);
   padding: 0.25rem;
   border-radius: var(--radius-md);
   border: 1px solid var(--border);

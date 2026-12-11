@@ -222,9 +222,9 @@
   font-weight: 600;
   padding: 0.1rem 0.5rem;
   border-radius: var(--radius-full);
-  background: #EEF2FF;
+  background: var(--primary-light);
   color: var(--primary);
-  border: 1px solid #C7D2FE;
+  border: 1px solid var(--primary-light-border);
 }
 
 .editor-section-body {
@@ -250,13 +250,15 @@
 .resume-form-group label {
   font-size: 0.82rem;
   font-weight: 600;
-  color: #334155;
+  color: var(--text-main);
 }
 
-.resume-input, .resume-textarea, .resume-select {
+.resume-input,
+.resume-textarea,
+.resume-select {
   padding: 0.65rem 0.85rem;
   border-radius: var(--radius-sm);
-  background: #F8FAFC;
+  background: var(--bg-input);
   border: 1px solid var(--border);
   color: var(--text-main);
   font-family: inherit;
@@ -265,8 +267,15 @@
   transition: all var(--transition-fast);
 }
 
-.resume-input:focus, .resume-textarea:focus, .resume-select:focus {
-  background: #14192D;
+.resume-input::placeholder,
+.resume-textarea::placeholder {
+  color: var(--text-subtle);
+}
+
+.resume-input:focus,
+.resume-textarea:focus,
+.resume-select:focus {
+  background: var(--bg-card-subtle);
   border-color: var(--primary);
   box-shadow: 0 0 0 3px rgba(136, 117, 255, 0.2);
 }
@@ -549,9 +558,12 @@
   body * {
     visibility: hidden;
   }
-  .preview-paper-card, .preview-paper-card * {
+
+  .preview-paper-card,
+  .preview-paper-card * {
     visibility: visible;
   }
+
   .preview-paper-card {
     position: absolute;
     left: 0;
@@ -568,7 +580,7 @@
 .resume-mobile-view-tabs {
   display: none;
   gap: 0.5rem;
-  background: #F1F5F9;
+  background: var(--bg-card);
   padding: 0.25rem;
   border-radius: var(--radius-md);
   border: 1px solid var(--border);

@@ -1,12 +1,12 @@
 /* ==========================================================================
-   AUTH LAYOUT STYLING (Modern Light SaaS Theme)
+   AUTH LAYOUT STYLING (Midnight Navy Theme)
    ========================================================================== */
 
 .auth-page-container {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background: var(--bg-dark, #F8FAFC);
+  background: var(--bg-canvas, #101426);
   position: relative;
   overflow-x: hidden;
 }
@@ -18,28 +18,33 @@
   left: 0;
   width: 100%;
   z-index: 10;
+  pointer-events: none;
 }
 
 .back-home-btn {
+  pointer-events: auto;
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  background: #FFFFFF;
-  border: 1px solid var(--border);
-  color: var(--text-muted);
+  background: rgba(19, 24, 43, 0.78);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: var(--text-secondary);
   padding: 0.45rem 1rem;
   border-radius: var(--radius-full);
   font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;
-  box-shadow: var(--shadow-xs);
+  box-shadow: var(--shadow-sm);
   transition: all var(--transition-fast);
 }
 
 .back-home-btn:hover {
-  color: var(--primary);
-  border-color: #C7D2FE;
-  box-shadow: var(--shadow-sm);
+  color: #FFFFFF;
+  background: rgba(32, 39, 68, 0.92);
+  border-color: var(--primary-light-border);
+  box-shadow: var(--shadow-md);
 }
 
 .auth-split-grid {
@@ -54,7 +59,7 @@
   background: linear-gradient(145deg, #1E1B4B 0%, #312E81 50%, #4338CA 100%);
   color: #FFFFFF;
   border-right: 1px solid rgba(255, 255, 255, 0.1);
-  padding: 4.5rem 5rem;
+  padding: 5.5rem 4rem 3.5rem 4rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -172,19 +177,20 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 3rem 2rem;
-  background: #F8FAFC;
+  padding: 2.5rem 2rem;
+  background: var(--bg-canvas);
   position: relative;
 }
 
 .auth-form-card {
   width: 100%;
   max-width: 480px;
-  padding: 2.5rem;
-  background: #FFFFFF;
+  margin: auto 0;
+  padding: 2.25rem 2.5rem;
+  background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: var(--radius-xl);
-  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.06), 0 0 0 1px rgba(0, 0, 0, 0.02);
+  box-shadow: var(--shadow-xl);
 }
 
 /* Responsive */

@@ -3,7 +3,7 @@
    ========================================================================== */
 
 .features-section {
-  background: #FFFFFF;
+  background: var(--bg-canvas);
   padding: 5rem 0;
 }
 
@@ -19,7 +19,7 @@
   flex-direction: column;
   position: relative;
   overflow: hidden;
-  background: #FFFFFF;
+  background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-sm);
@@ -40,7 +40,7 @@
 
 .feature-card:hover {
   transform: translateY(-4px);
-  border-color: #C7D2FE;
+  border-color: var(--primary-light-border);
   box-shadow: var(--shadow-md);
 }
 
@@ -76,7 +76,8 @@
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--text-muted);
-  background: #F1F5F9;
+  background: var(--bg-card-subtle);
+  border: 1px solid var(--border);
   padding: 0.2rem 0.6rem;
   border-radius: var(--radius-full);
 }
@@ -116,7 +117,7 @@
 }
 
 .feature-learn-more:hover {
-  color: #4338CA;
+  color: var(--primary-hover);
   gap: 0.55rem;
 }
 

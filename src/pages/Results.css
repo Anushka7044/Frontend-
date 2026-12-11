@@ -213,7 +213,7 @@
 
 .insight-card-item {
   padding: 0.85rem;
-  background: #F8FAFC;
+  background: var(--bg-card-subtle);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   display: flex;
@@ -363,7 +363,7 @@
 
 .results-data-table th {
   padding: 0.75rem 1rem;
-  background: #F8FAFC;
+  background: var(--bg-card-subtle);
   color: var(--text-muted);
   font-weight: 600;
   font-size: 0.74rem;
@@ -379,7 +379,7 @@
 }
 
 .results-data-table tr:hover td {
-  background: #F8FAFC;
+  background: var(--bg-hover);
 }
 
 .subject-name-cell .subj-title {
@@ -417,7 +417,7 @@
 .grade-A { background: var(--primary-light); color: var(--primary); }
 .grade-Bplus { background: var(--accent-purple-light); color: #7C3AED; }
 .grade-B { background: var(--accent-amber-light); color: #D97706; }
-.grade-C { background: #FFF7ED; color: #EA580C; }
+.grade-C { background: rgba(249, 115, 22, 0.15); color: #FB923C; }
 .grade-F { background: var(--accent-rose-light); color: #DC2626; }
 
 .table-actions-group {
@@ -427,7 +427,7 @@
 }
 
 .table-action-icon {
-  background: #F8FAFC;
+  background: var(--bg-card-subtle);
   border: 1px solid var(--border);
   color: var(--text-muted);
   width: 28px;
@@ -441,7 +441,7 @@
 }
 
 .table-action-icon:hover {
-  background: #F1F5F9;
+  background: var(--bg-hover);
   color: var(--text-main);
 }
 

@@ -22,12 +22,19 @@
   --primary-light: rgba(136, 117, 255, 0.15); /* Soft Violet Tint */
   --primary-light-border: rgba(136, 117, 255, 0.32);
   --primary-glow: rgba(136, 117, 255, 0.3);
+  --accent-primary: #8875FF;
+  --accent-primary-hover: #7762FA;
 
   /* Secondary Accent (Fresh Teal) */
   --secondary: #40D9C2;          /* Fresh Teal */
   --secondary-light: rgba(64, 217, 194, 0.15);
   --secondary-hover: #32C2AC;
   --secondary-glow: rgba(64, 217, 194, 0.25);
+  --accent-secondary: #40D9C2;
+
+  /* Elevated & Status Aliases */
+  --bg-surface-elevated: #202744;
+  --status-danger: #F87171;
 
   /* Status & Auxiliary Accents */
   --accent-cyan: #38BDF8;        /* Sky Cyan */
@@ -54,6 +61,7 @@
   /* Borders & Dividers (Subtle, low-contrast blue-gray) */
   --border: #252D4A;             /* Subtle low-contrast blue-gray */
   --border-subtle: #1C233B;      /* Deeper divider */
+  --border-light: #252D4A;
   --border-focus: #8875FF;       /* Electric Violet focus */
   --border-hover: #364166;       /* Clean hover border */
 
@@ -380,6 +388,18 @@ a {
   border-color: var(--primary);
   box-shadow: 0 0 0 3px rgba(136, 117, 255, 0.18);
   background: var(--bg-surface);
+}
+
+/* Keep browser autofill readable on dark inputs */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+  -webkit-text-fill-color: var(--text-main);
+  -webkit-box-shadow: 0 0 0 1000px var(--bg-input) inset;
+  caret-color: var(--text-main);
+  transition: background-color 5000s ease-in-out 0s;
 }
 
 /* Section Header Utility */

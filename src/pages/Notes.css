@@ -295,7 +295,8 @@
   font-size: 0.7rem;
   font-weight: 500;
   color: var(--text-muted);
-  background: #F1F5F9;
+  background: var(--bg-card-subtle);
+  border: 1px solid var(--border);
   padding: 0.15rem 0.45rem;
   border-radius: var(--radius-sm);
 }
@@ -333,7 +334,7 @@
   display: flex;
   align-items: center;
   gap: 0.45rem;
-  background: #F8FAFC;
+  background: var(--bg-card-subtle);
   border: 1px solid var(--border);
   padding: 0.4rem 0.6rem;
   border-radius: var(--radius-sm);
@@ -367,7 +368,8 @@
 .note-tag-chip {
   font-size: 0.68rem;
   color: var(--text-muted);
-  background: #F1F5F9;
+  background: var(--bg-card-subtle);
+  border: 1px solid var(--border);
   padding: 0.1rem 0.4rem;
   border-radius: var(--radius-sm);
   font-weight: 500;
@@ -394,7 +396,7 @@
 }
 
 .note-icon-action-btn {
-  background: #F8FAFC;
+  background: var(--bg-card-subtle);
   border: 1px solid var(--border);
   color: var(--text-muted);
   width: 28px;
@@ -408,7 +410,7 @@
 }
 
 .note-icon-action-btn:hover {
-  background: #F1F5F9;
+  background: var(--bg-hover);
   color: var(--text-main);
   border-color: var(--border-hover);
 }

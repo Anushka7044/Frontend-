@@ -12,9 +12,9 @@
   border-radius: var(--radius-xl);
   text-align: center;
   overflow: hidden;
-  background: linear-gradient(135deg, #EEF2FF 0%, #F5F3FF 50%, #E0F2FE 100%);
-  border: 1px solid #C7D2FE;
-  box-shadow: 0 20px 40px -15px rgba(79, 70, 229, 0.15);
+  background: linear-gradient(135deg, rgba(136, 117, 255, 0.16) 0%, rgba(32, 39, 68, 0.95) 50%, rgba(64, 217, 194, 0.14) 100%), var(--bg-card);
+  border: 1px solid var(--primary-light-border);
+  box-shadow: var(--shadow-xl);
 }
 
 .cta-glow-effect {
